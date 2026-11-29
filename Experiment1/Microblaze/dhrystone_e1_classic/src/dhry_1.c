@@ -74,8 +74,10 @@ XTime barebones_clock() {
 }
 
 void print_time(char *label, float time) {
-  int ms = (int)(time * 10000.0F + 0.5F);
-  xil_printf("%-43s %d.%04d\n", label, ms / 10000, ms % 10000);
+  u32 whole = (u32)time;
+  u32 frac  = (u32)((time - (float)whole) * 10000.0F + 0.5F);
+  if (frac >= 10000) { whole++; frac -= 10000; }
+  xil_printf("%-43s %u.%04u\n", label, whole, frac);
 }
 
 
@@ -411,7 +413,7 @@ int main ()
 		print_time ("Total execution time (us):", Final_User_Time);
 		xil_printf ("Timer counts (User_Time):  %u\n", (u32)User_Time);
 		xil_printf ("CPU clock cycles:          %u\n",
-					(u32)((float)User_Time * ((float)CLOCKS_PER_SEC / (float)COUNTS_PER_SECOND)));
+            (u32)(((u64)User_Time * (u64)CLOCKS_PER_SEC) / (u64)COUNTS_PER_SECOND));
 		xil_printf ("\n");
 		xil_printf("The Dhrystone App has run successfully\r\n");
 	}
