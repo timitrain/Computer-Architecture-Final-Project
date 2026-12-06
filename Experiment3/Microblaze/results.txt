@@ -1,0 +1,45 @@
+Merge sort benchmark (Experiment 3)
+CPU clock (Hz):    81247969
+Timer clock (Hz):  81247969
+D-cache size (B):  32768 (DCACHE_SIZE_BYTES)
+Element size (B):  4, working set = 2*N*4 (array + aux)
+
+CSV,N,footprint_B,footprint_over_cache_x100,reps,total_cycles,cycles_per_sort,us_per_sort,checksum,ok
+N=    128  footprint=    1024 B (0.03 x cache)  reps=512
+   cycles/sort=91770  time/sort=1129.50 us  checksum=6071E5C9  OK
+CSV,128,1024,0.03,512,46986286,91770,1129.50,6071E5C9,1
+N=    256  footprint=    2048 B (0.06 x cache)  reps=256
+   cycles/sort=204245  time/sort=2513.84 us  checksum=6AEB4C50  OK
+CSV,256,2048,0.06,256,52286721,204245,2513.84,6AEB4C50,1
+N=    512  footprint=    4096 B (0.12 x cache)  reps=128
+   cycles/sort=435921  time/sort=5365.31 us  checksum=8706ADF9  OK
+CSV,512,4096,0.12,128,55797939,435921,5365.31,8706ADF9,1
+N=   1024  footprint=    8192 B (0.25 x cache)  reps=64
+   cycles/sort=939165  time/sort=11559.24 us  checksum=E3A82D33  OK
+CSV,1024,8192,0.25,64,60106587,939165,11559.24,E3A82D33,1
+N=   2048  footprint=   16384 B (0.50 x cache)  reps=32
+   cycles/sort=1999970  time/sort=24615.63 us  checksum=B308CBB9  OK
+CSV,2048,16384,0.50,32,63999041,1999970,24615.63,B308CBB9,1
+N=   4096  footprint=   32768 B (1.00 x cache)  reps=16
+   cycles/sort=4286971  time/sort=52764.03 us  checksum=F8F17B98  OK
+CSV,4096,32768,1.00,16,68591539,4286971,52764.03,F8F17B98,1
+N=   8192  footprint=   65536 B (2.00 x cache)  reps=8
+   cycles/sort=9165327  time/sort=112806.84 us  checksum=B3E78691  OK
+CSV,8192,65536,2.00,8,73322622,9165327,112806.84,B3E78691,1
+N=  16384  footprint=  131072 B (4.00 x cache)  reps=4
+   cycles/sort=19464712  time/sort=239571.67 us  checksum=3156E9F9  OK
+CSV,16384,131072,4.00,4,77858848,19464712,239571.67,3156E9F9,1
+N=  32768  footprint=  262144 B (8.00 x cache)  reps=2
+   cycles/sort=40923149  time/sort=503682.11 us  checksum=9DA9ADC7  OK
+CSV,32768,262144,8.00,2,81846298,40923149,503682.11,9DA9ADC7,1
+N=  65536  footprint=  524288 B (16.00 x cache)  reps=1
+   cycles/sort=86311200  time/sort=1062318.24 us  checksum=CC12360E  OK
+CSV,65536,524288,16.00,1,86311200,86311200,1062318.24,CC12360E,1
+N= 131072  footprint= 1048576 B (32.00 x cache)  reps=1
+   cycles/sort=182213992  time/sort=2242689.80 us  checksum=CB7D3D33  OK
+CSV,131072,1048576,32.00,1,182213992,182213992,2242689.80,CB7D3D33,1
+N= 262144  footprint= 2097152 B (64.00 x cache)  reps=1
+   cycles/sort=383210290  time/sort=4716552.23 us  checksum=7F23717D  OK
+CSV,262144,2097152,64.00,1,383210290,383210290,4716552.23,7F23717D,1
+
+All sizes sorted and verified correctly.
